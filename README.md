@@ -1,31 +1,111 @@
-﻿Joana | Personal Portfolio
-Welcome to my personal portfolio website. This project was developed to showcase my academic background, skills, and projects as a Computer Science student. It serves as a living document of my progression in web development across two midterm activities.
+# Joana | Personal Portfolio
 
-🚀 Live Deployment
+## Description
 
+A creative personal portfolio website for a Computer Science student, originally built with vanilla HTML, CSS, and JavaScript with a **Winter Blue** color scheme. This branch (**feature/react-vercel-redesign**) completely reworks the design with a modern glassmorphism aesthetic and converts the entire project into a **React** application using **Vite**, ready for deployment on **Vercel**.
 
-📝 Project Evolution & Updates
-Midterm Activity 1: Initial Implementation
-The foundation of this portfolio was built using core web technologies. The focus was on establishing a clean, minimalist design, correct semantic structure, and basic client-side interactivity.
+The redesign features floating gradient orbs, glassmorphism cards, animated gradient text, a scroll progress bar, real-time form validation, and a polished dark/light mode toggle — all while preserving the original blue (#5B9BD5) color identity.
 
-Design: Implemented a "Winter Blue" color scheme using CSS Variables for easy theme management.
-UI/UX: Created a fully responsive layout that adapts seamlessly from desktop to mobile screens, including a hamburger menu.
-Functionality: Integrated a Dark/Light mode toggle using JavaScript and localStorage to save user preferences.
-Midterm Activity 2: Dynamic Upgrades & Tech-Stack Integration
-For the second phase, the goal was to elevate the portfolio from a static page to a functional, cloud-connected web application, while heavily refining the User Interface and Experience.
+## Purpose
 
-Tech-Stack Addition (Cloud Connection): Integrated Web3Forms API to transform the static "Contact" section into a fully dynamic form. When users submit the form, the data is sent via a POST request using the JavaScript fetch API to a cloud host, which then emails the results directly to me.
-UI/UX Improvements:
-Added a Glassmorphism effect to the fixed navigation header.
-Implemented Scroll Reveal Animations using the Intersection Observer API so sections smoothly fade in as the user scrolls, making the site feel highly interactive and modern.
-Upgraded the Skills section into modern "pill-shaped" tags.
-Added glowing focus states to the contact form inputs for better accessibility and user feedback.
-Added hover-lift effects to the project card.
-Code Quality: Refactored the HTML to use proper semantic tags (<main>, <section>), and heavily commented both the CSS and JavaScript to demonstrate problem-solving and code organization.
-🛠️ Tech Stack
-Frontend: HTML5, CSS3, JavaScript (ES6+)
-Styling Methodology: CSS Custom Properties (Variables), Flexbox, CSS Grid
-API Integration: Web3Forms (Cloud Form Handling)
-Version Control: Git & GitHub
-Hosting: GitHub Pages
+- **Establish a professional online presence** showcasing academic background, skills, and projects.
+- **Demonstrate front-end proficiency** through the portfolio's own creative design and React architecture.
+- **Serve as a living document** of progression across multiple midterm activities.
+- **Showcase cloud API integration** (Web3Forms) with secure environment variable management.
 
+## Tech Stack
+
+| Technology | Purpose |
+|-----------|---------|
+| **React 19** | Component-based UI library |
+| **Vite 6** | Build tool and dev server |
+| **Web3Forms API** | Cloud email service for contact form |
+| **Vercel** | Deployment and hosting platform |
+| **GitHub** | Version control |
+| **Google Fonts** | Inter + Outfit typography |
+
+## Project Structure
+
+```
+SE-2---Portfolio-AGBUNAG/
+├── src/
+│   ├── components/
+│   │   ├── About.jsx          # Bio section with decorative accent
+│   │   ├── BackToTop.jsx      # Floating scroll-to-top button
+│   │   ├── Contact.jsx        # Web3Forms form with validation
+│   │   ├── Footer.jsx         # Site footer
+│   │   ├── Hero.jsx           # Animated gradient hero with floating orbs
+│   │   ├── Navbar.jsx         # Glassmorphism nav with theme toggle
+│   │   ├── Projects.jsx       # Featured project card
+│   │   ├── RevealOnScroll.jsx # Scroll reveal animation wrapper
+│   │   ├── ScrollProgress.jsx # Top scroll progress bar
+│   │   └── Skills.jsx         # Skill pill tags with glow hover
+│   ├── App.jsx                # Root component with ThemeContext
+│   ├── main.jsx               # React entry point
+│   └── index.css              # Global styles (glassmorphism, themes, animations)
+├── .env                       # Environment variables (GIT IGNORED)
+├── .env.example               # Environment variable template
+├── .gitignore                 # Git ignore rules
+├── vercel.json                # Vercel build configuration
+├── index.html                 # Vite HTML entry point
+├── package.json               # Dependencies and scripts
+├── vite.config.js             # Vite configuration
+└── README.md                  # This file
+```
+
+## Design Highlights
+
+- **Glassmorphism** cards and navigation with `backdrop-filter: blur`
+- **Floating gradient orbs** in the hero section (CSS keyframe animations)
+- **Animated gradient text** for the hero name
+- **Scroll progress bar** — blue gradient indicator at the top
+- **Dark/Light mode** with localStorage persistence
+- **Real-time form validation** with visual success/error states
+- **Scroll reveal animations** via Intersection Observer
+- **Fully responsive** — desktop, tablet, and mobile layouts
+
+## Environment Variables
+
+```bash
+cp .env.example .env
+```
+
+| Variable | Description |
+|----------|-------------|
+| `VITE_WEB3FORMS_KEY` | Web3Forms access key from [web3forms.com](https://web3forms.com/) |
+
+## Getting Started
+
+```bash
+git clone https://github.com/atheenalee915-coder/SE-2---Portfolio-AGBUNAG.git
+cd SE-2---Portfolio-AGBUNAG
+git checkout feature/react-vercel-redesign
+npm install
+cp .env.example .env
+# Edit .env with your Web3Forms key
+npm run dev
+```
+
+## Deployment on Vercel
+
+1. Push this branch to GitHub
+2. Go to [vercel.com](https://vercel.com) and import the repository
+3. Vercel auto-detects Vite (enforced by `vercel.json`)
+4. Add `VITE_WEB3FORMS_KEY` in **Settings → Environment Variables**
+5. Deploy
+
+## Git Branching
+
+| Branch | Description |
+|--------|-------------|
+| `main` | Original static HTML/CSS/JS portfolio |
+| `feature/midterm-2-updates` | Web3Forms + UI improvements |
+| `feature/react-vercel-redesign` | Full React + Vite redesign for Vercel |
+
+## Author
+
+**Joana** — Computer Science Student
+
+## License
+
+This project is for educational and portfolio purposes.
